@@ -1,0 +1,29 @@
+Name: NetLogic
+Type: NetLogicCategoryFolder
+Children:
+- Name: CreateTestScreen
+  Type: NetLogic
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: CreateTestScreenMethod
+- Name: CreateTestScreenMethod
+  Type: MethodInvocation
+  Children:
+  - Name: ObjectPointer
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType"
+  - Name: Method
+    Type: BaseDataVariableType
+    DataType: String
+  - Class: Reference
+    Target: ns=3;i=98
+    Direction: Forward
