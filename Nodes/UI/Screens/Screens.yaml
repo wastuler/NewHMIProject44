@@ -34,7 +34,7 @@ Children:
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#0fafff"
+      Value: "#7b3fe4"
     - Name: Label
       Type: Label
       Children:
@@ -55,7 +55,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"BLUE"}
+        Value: {"LocaleId":"en-US","Text":"PURPLE"}
       - Name: TextHorizontalAlignment
         Type: BaseVariableType
         DataType: TextHorizontalAlignment
@@ -94,7 +94,7 @@ Children:
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#eb001b"
+      Value: "#00a3a3"
     - Name: Label
       Type: Label
       Children:
@@ -115,7 +115,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"RED"}
+        Value: {"LocaleId":"en-US","Text":"TEAL"}
       - Name: TextHorizontalAlignment
         Type: BaseVariableType
         DataType: TextHorizontalAlignment
@@ -154,7 +154,7 @@ Children:
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#22a06b"
+      Value: "#f5c400"
     - Name: Label
       Type: Label
       Children:
@@ -175,7 +175,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"GREEN"}
+        Value: {"LocaleId":"en-US","Text":"YELLOW"}
       - Name: TextHorizontalAlignment
         Type: BaseVariableType
         DataType: TextHorizontalAlignment
@@ -214,7 +214,7 @@ Children:
     - Name: FillColor
       Type: BaseDataVariableType
       DataType: Color
-      Value: "#f29900"
+      Value: "#1f3a93"
     - Name: Label
       Type: Label
       Children:
@@ -235,7 +235,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"ORANGE"}
+        Value: {"LocaleId":"en-US","Text":"NAVY"}
       - Name: TextHorizontalAlignment
         Type: BaseVariableType
         DataType: TextHorizontalAlignment
@@ -252,3 +252,49 @@ Children:
         Type: BaseDataVariableType
         DataType: FontWeightEnum
         Value: 700
+- Name: Screen2
+  Type: Screen
+  Children:
+  - Name: Width
+    Type: BaseVariableType
+    DataType: Size
+    Value: 1920.0
+  - Name: Height
+    Type: BaseVariableType
+    DataType: Size
+    Value: 1080.0
+  - Name: TitleLabel
+    Type: Label
+    Children:
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 100.0
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      Value: 100.0
+    - Name: Width
+      Type: BaseVariableType
+      DataType: Size
+      Value: 650.0
+    - Name: Height
+      Type: BaseVariableType
+      DataType: Size
+      Value: 80.0
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"SCREEN 2"}
+    - Name: TextVerticalAlignment
+      Type: BaseVariableType
+      DataType: TextVerticalAlignment
+      Value: 1
+    - Name: FontSize
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: 36.0
+    - Name: FontWeight
+      Type: BaseDataVariableType
+      DataType: FontWeightEnum
+      Value: 700

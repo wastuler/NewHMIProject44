@@ -52,39 +52,39 @@ public class CreateTestScreen : BaseNetLogic
 
         var rectangle1 = CreateRectangle(
             "Rectangle1",
-            "BLUE",
+            "PURPLE",
             100,
             100,
             300,
             200,
-            0xff0fafff);
+            0xff7b3fe4);
 
         var rectangle2 = CreateRectangle(
             "Rectangle2",
-            "RED",
+            "TEAL",
             450,
             100,
             300,
             200,
-            0xffeb001b);
+            0xff00a3a3);
 
         var rectangle3 = CreateRectangle(
             "Rectangle3",
-            "GREEN",
+            "YELLOW",
             100,
             350,
             300,
             200,
-            0xff22a06b);
+            0xfff5c400);
 
         var rectangle4 = CreateRectangle(
             "Rectangle4",
-            "ORANGE",
+            "NAVY",
             450,
             350,
             300,
             200,
-            0xfff29900);
+            0xff1f3a93);
 
 
         //---------------------------------------------------------
